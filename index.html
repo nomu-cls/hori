@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>「売らなきゃ！」から卒業。セールスが楽になるクロージングのやり方セミナー</title>
+    <meta name="description" content="営業歴19年、成約率50%超え。クロージングが楽になる信頼ベースのセールス設計セミナー。">
+    <!-- 綺麗かわいい雰囲気を出すために、少し丸みのある明朝体とゴシック体を設定 -->
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* ピンクベースの「綺麗かわいい」配色設定 */
+            --primary-color: #B55B75; /* エレガントなローズピンク（信頼感＋綺麗） */
+            --primary-light: #D989A0;
+            --accent-color: #F0A3B7; /* かわいらしいソフトピンク */
+            --accent-light: #FCE1E8;
+            --text-main: #5C4A51; /* やわらかいブラウン系グレー */
+            --text-light: #8C7A81;
+            --bg-base: #FFFDFE;
+            --bg-light: #FFF2F6;
+            --bg-tint: #FFF8FA;
+            --btn-color1: #F0A3B7;
+            --btn-color2: #E87A9A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Zen Kaku Gothic New', sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-base);
+            line-height: 1.8;
+            letter-spacing: 0.05em;
+        }
+
+        h1, h2, h3, h4, h5, h6, .serif {
+            font-family: 'Shippori Mincho', serif;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .text-primary { color: var(--primary-color); }
+        .text-accent { color: var(--accent-color); }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 3rem; }
+        .mt-8 { margin-top: 3rem; }
+        .pb-8 { padding-bottom: 3rem; }
+        .bold { font-weight: 700; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--btn-color1) 0%, var(--btn-color2) 100%);
+            color: #FFF;
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 15px rgba(232, 122, 154, 0.3);
+            transition: all 0.3s ease;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(232, 122, 154, 0.4);
+            background: linear-gradient(135deg, var(--btn-color2) 0%, var(--btn-color1) 100%);
+        }
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(232, 122, 154, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(232, 122, 154, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(232, 122, 154, 0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(180deg, var(--bg-tint) 0%, var(--bg-base) 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: "✨";
+            position: absolute;
+            top: 20px;
+            left: 20%;
+            font-size: 24px;
+            opacity: 0.6;
+        }
+        .hero::after {
+            content: "🌸";
+            position: absolute;
+            top: 60px;
+            right: 15%;
+            font-size: 32px;
+            opacity: 0.4;
+        }
+        .hero-tag {
+            display: inline-block;
+            background-color: var(--primary-light);
+            color: #FFF;
+            padding: 6px 20px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            letter-spacing: 0.1em;
+            box-shadow: 0 4px 10px rgba(217, 137, 160, 0.2);
+        }
+        .hero-title {
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+        .hero-title span {
+            color: var(--accent-color);
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .hero-title .sub-title {
+            color: var(--primary-light);
+            font-size: 1.5rem;
+            margin-top: 15px;
+            display: block;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto 30px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(181, 91, 117, 0.15);
+            border: 5px solid #FFF;
+        }
+        .hero-date-box {
+            background-color: #FFF;
+            border: 2px dashed var(--primary-light);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+            position: relative;
+        }
+        .hero-date-box::before {
+            content: "🎀";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            background: #FFF;
+            padding: 0 10px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 60px 0;
+            position: relative;
+        }
+        .section-alt {
+            background-color: var(--bg-light);
+        }
+        .section-primary {
+            background-color: var(--primary-color);
+            color: #FFF;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        .section-primary .section-title {
+            color: #FFF;
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        /* Intro/Dialogue box */
+        .dialogue-box {
+            background-color: #FFF;
+            border-left: 4px solid var(--primary-light);
+            padding: 20px 25px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(181, 91, 117, 0.05);
+        }
+        
+        /* Pain Points */
+        .pain-points {
+            background-color: #FFF;
+            border: 2px solid var(--accent-light);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 10px 25px rgba(181, 91, 117, 0.05);
+            position: relative;
+        }
+        .pain-points::before {
+            content: "💡";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 30px;
+            background: #FFF;
+            border-radius: 50%;
+            padding: 5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .pain-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+        .pain-list li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        .pain-list li::before {
+            content: "♡";
+            position: absolute;
+            left: 0;
+            top: -2px;
+            color: var(--primary-light);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* Profile Section */
+        .profile-card {
+            background-color: #FFF;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(181, 91, 117, 0.08);
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        @media (min-width: 768px) {
+            .profile-card {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            .profile-img-wrap {
+                flex: 0 0 250px;
+            }
+        }
+        .profile-img-wrap img {
+            border-radius: 50%;
+            border: 6px solid var(--accent-light);
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+        .profile-content h3 {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        .profile-content .role {
+            color: var(--primary-light);
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .achievement-list {
+            margin: 20px 0;
+            padding-left: 20px;
+            font-size: 0.95rem;
+        }
+        .achievement-list li {
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+        .achievement-list li::marker {
+            color: var(--primary-light);
+        }
+
+        /* Voice/Testimonials */
+        .voice-card {
+            background-color: #FFF;
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(181, 91, 117, 0.06);
+            position: relative;
+        }
+        .voice-card::before {
+            content: "“";
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--accent-light);
+            font-family: serif;
+            line-height: 1;
+            z-index: 0;
+        }
+        .voice-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Seminar Details */
+        .detail-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #FFF;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .detail-table th, .detail-table td {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--bg-light);
+            text-align: left;
+        }
+        .detail-table td {
+            color: var(--text-main);
+        }
+        .detail-table th {
+            background-color: var(--primary-light);
+            color: #FFF;
+            width: 30%;
+            font-weight: 600;
+        }
+        .detail-table tr:last-child th, .detail-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Story Block */
+        .story-block {
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 2px dotted var(--accent-light);
+        }
+        .story-block:last-child {
+            border-bottom: none;
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 30px 0;
+        }
+        .photo-grid img {
+            border-radius: 12px;
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            box-shadow: 0 6px 15px rgba(181, 91, 117, 0.1);
+        }
+        
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="section hero">
+        <div class="container">
+            <div class="hero-tag">売らなきゃを卒業する！</div>
+            <h1 class="hero-title serif">
+                <span style="font-family: 'Zen Kaku Gothic New', sans-serif;">「考えます」で終わらない。</span>
+                セールスが楽になる<br>
+                クロージングのやり方<br>
+                <span class="sub-title">無料オンラインセミナー</span>
+            </h1>
+
+            <!-- Hero Image -->
+            <img src="./8cca1067-9665-4042-ae43-d117c5f012c1.jpeg" alt="セミナーメイン画像" class="hero-image">
+
+            <div class="hero-date-box">
+                <p class="mb-2" style="font-size: 1.1rem; color: var(--primary-color);">【日程】</p>
+                <p class="bold" style="font-size: 1.4rem; color: var(--primary-color);">2026年4月20日(月) 20:00〜21:30</p>
+                <p class="text-light" style="font-size: 0.9rem; margin-top: 10px;">@Zoom（オンライン） / 参加費無料<br>※アーカイブ配信はありません</p>
+            </div>
+
+            <a href="https://ws.formzu.net/fgen/S888369115/" class="btn btn-pulse" target="_blank" rel="noopener noreferrer">
+                無料でセミナーに申し込む ✨
+            </a>
+        </div>
+    </header>
+
+    <!-- Intro Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="dialogue-box">
+                <p class="bold mb-2 text-primary">【セールスって難しいイメージです】</p>
+                <p>ふと思い出したのですが、セールスコンサルを始めた時、お客様に最初に言われた一言でした。</p>
+            </div>
+
+            <p class="mb-4 text-center">
+                そうですよね…セールスをやってきていない人からしてみたら
+            </p>
+            
+            <ul class="pain-list" style="margin: 0 auto 30px; max-width: 300px;">
+                <li>売れなかったら嫌</li>
+                <li>セールスってどうやるの？</li>
+                <li>売り込みはしたくない！</li>
+            </ul>
+
+            <p class="mb-4 text-center">
+                って思ったりしますよね。<br>
+                「とにかく場数を踏めばいいよ！」「慣れれば怖くなくなるよ！」<br>
+                私もセールス始めた時に先輩に言われました。
+            </p>
+
+            <p class="mb-4 bold text-primary text-center" style="font-size: 1.2rem;">
+                でも、「いや、それまでができないんだよ！」<br>
+                って思いますよね。
+            </p>
+            
+            <div class="pain-points">
+                <h3 class="serif text-primary text-center mb-4">こんな悩みありませんか？</h3>
+                <ul class="pain-list">
+                    <li>クロージングまでの流れが上手くできない</li>
+                    <li>「考えます」と言われていつも終わってしまう</li>
+                    <li>とにかく成約できない…</li>
+                </ul>
+            </div>
+            
+            <p class="text-center mb-8">
+                もし、あなたが<span class="bold text-primary">"セールスが難しい"</span>と感じてるなら、それは<br>
+                <span class="bold" style="font-size: 1.3rem; color: var(--primary-light);">【売ろうとしているから】</span><br>
+                かもしれないですね。
+            </p>
+
+            <p class="mb-4">
+                例えば、スタバでレジのお姉さんに<br>
+                「これ、新メニューですごく美味しいので飲んでみてください！」<br>
+                ってキラキラして言われたら、「こいつ売ろうとしてんなっ！」って思いませんよね（笑）
+            </p>
+            <p class="mb-4 text-center">
+                <span class="bold" style="color: var(--primary-color);">美味しいってことを知ってほしい！という気持ちが伝わってくるからです。</span>
+            </p>
+            
+            <div class="dialogue-box" style="background-color: var(--primary-color); color: #FFF; border-left-color: var(--accent-color);">
+                <p style="font-size: 1.1rem; text-align: center;">
+                    セールスも、同じです。<br>
+                    「売らなきゃ」から入るから怖くなる。<br>
+                    <span style="font-size: 1.3rem; font-weight: bold; color: #FFF; border-bottom: 2px solid var(--accent-light); padding-bottom: 2px; display: inline-block; margin: 10px 0;">「この人に届けたい！」</span><br>から入ると、それはもう売り込みじゃなくて<br>ただの"伝える"行為になります。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seminar Content Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">このセミナーで得られること</h2>
+            
+            <p class="text-center mb-4">
+                営業歴19年、無形商材（オンラインコンテンツ）で<span class="bold text-primary">成約率50%超え</span>の「成約できるセールスの流れ」をお伝えし、<br>
+                一緒にスクリプトを作成します。
+            </p>
+
+            <div class="photo-grid">
+                <img src="./589728517_18541828696013058_7945187709224214592_n.jpg" alt="セミナー風景1">
+                <img src="./593459833_24729531400059071_3615762176891705910_n.jpg" alt="セミナー風景2">
+            </div>
+
+            <ul class="pain-list" style="background-color: var(--bg-light); padding: 30px; border-radius: 16px;">
+                <li><span class="bold text-primary">なぜ、「考えます」で終わってしまうのか理由がわかる</span></li>
+                <li><span class="bold text-primary">スクリプトの全体像が作れるようになる</span></li>
+                <li><span class="bold text-primary">どうやったら成約ができるのかを明確に理解できる</span></li>
+            </ul>
+
+            <div class="text-center mt-8">
+                <a href="https://ws.formzu.net/fgen/S888369115/" class="btn btn-pulse" target="_blank" rel="noopener noreferrer">
+                    無料でセミナーに申し込む ✨
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">受講生の声</h2>
+            
+            <div class="voice-card">
+                <div class="voice-content">
+                    <h3 class="text-primary mb-2" style="font-size: 1.1rem;">マインドシフトで「セールスが楽しい！」と心から思えるように（Yさん）</h3>
+                    <p>堀さんのセールス講座では、技術についても学びはしましたが、マインドセットに重きが置かれていました。<br><br>このマインドセットのおかげで、セールスに苦手意識があった根本原因に気付くことができ、マインドシフトによってその原因を取り除き、「セールスが楽しい！」と心から思えるようになりました。<br><br>セールス中は、セールスする商品・サービスによって目の前にお越しくださった方の人生がより良くなる可能性があるか、一方で、コンテンツホルダーさんにとってもその方が買ってくださったら嬉しいかの2つの観点だけを考えるようになりました。</p>
+                </div>
+            </div>
+
+            <div class="voice-card">
+                <div class="voice-content">
+                    <h3 class="text-primary mb-2" style="font-size: 1.1rem;">80万の商品が契約取れました！（Nさん）</h3>
+                    <p>堀さん、今年色々と教えてくださってありがとうございました。<br>おかげでセールスがますます楽しくなってきました。<br><br>前回の堀さんとのコンサル後、2名面談したのですが1名契約取れました。<br>期待値、入れてみました笑<br>↑こちら80万の商品です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile & Story Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 60px;">講師プロフィール</h2>
+            
+            <div class="profile-card mb-8" style="margin-top: 20px;">
+                <div class="profile-img-wrap" style="transform: translateY(-40px); text-align: center;">
+                    <img src="./648229703_25511413245204212_6894867493482456045_n.jpg" alt="堀早良依" style="display: inline-block;">
+                </div>
+                <div class="profile-content">
+                    <h3 class="serif">堀 早良依</h3>
+                    <span class="role">クロージングが楽になるセールスコンサルタント</span>
+                    
+                    <p class="mb-2" style="font-size: 0.95rem;">
+                        有形・無形商材、BtoB・BtoC、対面・オンライン、1対1・1対多——<br>
+                        セールスの"あらゆる現場"を経験してきた、セールスコンサルタント。
+                    </p>
+                    
+                    <ul class="achievement-list" style="font-size: 0.9rem;">
+                        <li>高級宝飾品（腕時計）の年間売上2億円を達成</li>
+                        <li>東証一部上場の研修会社にて、全営業成績1位を獲得</li>
+                        <li>コンテンツビジネスのプロモーションで、1回あたり1,000万〜3,000万円の売上を継続的に達成（オンライン個別相談セールスにて、平均成約率40%）</li>
+                        <li>セールスチームの立ち上げを経験。未経験者を一人前のセールスパーソンへ育成</li>
+                    </ul>
+                    
+                    <p class="bold text-primary" style="font-size: 1.05rem; margin-top: 20px;">培ってきたのは、「売り込む技術」ではありません。<br>お客様が自然と「お願いしたい」と感じる、信頼ベースのセールス設計です。</p>
+                </div>
+            </div>
+
+            <div class="photo-grid" style="margin-top: -20px; margin-bottom: 40px;">
+                <img src="./599594311_24794908090188068_3646022062384635921_n.jpg" alt="プロフィール写真2">
+                <img src="./671311678_25912188015126731_7604895991167568347_n.jpg" alt="プロフィール写真3">
+            </div>
+
+            <!-- Story -->
+            <div style="background: var(--bg-tint); padding: 40px; border-radius: 16px; margin-top: 40px; border: 1px solid var(--accent-light);">
+                <h3 class="serif text-primary text-center mb-4">＜ストーリー＞ 堀早良依の営業ストーリー</h3>
+                
+                <div class="story-block">
+                    <p><strong>「私、営業できるかも。」</strong><br>
+                    大学時代、SONYのVAIO販売で全国TOP15に選ばれた時、そう思った。人見知りで、話すのも得意じゃなかった私が、結果を出せた。それが、自信になった。<br>
+                    でも、その自信はすぐに打ち砕かれることになる。</p>
+                </div>
+
+                <div class="story-block">
+                    <p>最初に入った会社は、NTTフレッツ光の営業。<br>
+                    私といえば、お客様に「意味わかんない！」と怒鳴られたり、契約当日に契約を破棄されたり、泣かず飛ばずの日々が続いた。<br><br>
+                    それでも諦めずに、高級宝飾業界に転職。<br>
+                    やっとの思いで売れた100万円の高級時計が、その日の夜に返品になったりもした。。。<br>
+                    「なんで私ってここまで失敗ばっかりなんだろうな」</p>
+                </div>
+                
+                <div class="story-block">
+                    <p>不思議だったのは、カリスマ営業マンのお客様はいつも「喜んで」買っていくこと。高いものを買っているのに、笑顔で帰っていく。即決で決めていく。<br><br>
+                    「なぜあの人は、あんなふうに売れるんだろう？」</p>
+                </div>
+
+                <div class="story-block">
+                    <p>心理学を学び、セールス代行として現場に立つようになった頃。私はある気づきを得た。<br>
+                    どんなに言葉を磨いても、どんなに技術を磨いても、信頼関係がなければ、何も届かない。<br><br>
+                    カリスマ営業マンが無意識にやっていたこと——<br>
+                    それば、<strong>商品を売る前に、まず人と人としての信頼を築くことだったのだ。</strong></p>
+                </div>
+
+                <div class="story-block" style="border-bottom: none; padding-bottom: 0;">
+                    <p class="bold text-center" style="color: var(--text-main); font-size: 1.2rem; line-height: 2;">
+                        「本当はセールスが嫌いなんじゃないの？」<br>
+                        かつて、そう言われたことがある。<br>
+                        でも今は、はっきり言える。<br><br>
+                        <span style="font-size: 1.4rem; color: var(--primary-color);">セールスが、大好きです。</span><br><br>
+                        信頼関係を土台に、お客様が喜んで購入していく流れを自分の意志で作り出せるようになった今、セールスはこんなにも、誰かの人生に寄り添える仕事だと知っている。
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section section-primary pb-8">
+        <div class="container">
+            <h2 class="section-title">セミナー開催概要</h2>
+            
+            <table class="detail-table mb-8">
+                <tr>
+                    <th>セミナー名</th>
+                    <td>売らなきゃを卒業する！<br>セールスが楽になるクロージングのやり方セミナー</td>
+                </tr>
+                <tr>
+                    <th>日程</th>
+                    <td>2026年4月20日(月) 20:00〜21:30</td>
+                </tr>
+                <tr>
+                    <th>参加方法</th>
+                    <td>zoom（オンライン）</td>
+                </tr>
+                <tr>
+                    <th>アーカイブ</th>
+                    <td>配信無し（リアルタイムでご参加ください）</td>
+                </tr>
+                <tr>
+                    <th>参加費</th>
+                    <td>無料</td>
+                </tr>
+                <tr>
+                    <th>お願い事項</th>
+                    <td>事前アンケートに回答をお願いします。アンケートに沿って内容を変えていきます。<br><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">【キャンセルポリシー＆お願い】</span><br>
+                    動画配信はありません。リアルタイムでご参加ください。</td>
+                </tr>
+            </table>
+
+            <div class="text-center mt-8 pb-8">
+                <p class="mb-4 bold" style="font-size: 1.2rem; color: var(--accent-light);">「どうやったら届くかな？」に変えるだけで<br>セールスはガラッと変わります。</p>
+                <a href="https://ws.formzu.net/fgen/S888369115/" class="btn btn-pulse" style="background: #FFF; color: var(--primary-color); font-size: 1.2rem; padding: 20px 40px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);" target="_blank" rel="noopener noreferrer">
+                    無料でセミナーに申し込む 🌸
+                </a>
+            </div>
+            
+            <div style="height: 40px;"></div>
+        </div>
+    </section>
+
+    <footer style="background-color: #FFFDFE; color: #8C7A81; text-align: center; padding: 30px 0; font-size: 0.8rem; border-top: 1px solid var(--accent-light);">
+        <p>&copy; 2026 堀早良依 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
